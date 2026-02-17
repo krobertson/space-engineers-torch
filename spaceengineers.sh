@@ -2,8 +2,6 @@
 
 set -eux
 
-export WINEDLLOVERRIDES="mscoree=n,b;mshtml=n,b"
-
 # Install Space Engineers
 steamcmd +force_install_dir /games/spaceengineers +login anonymous +@sSteamCmdForcePlatformType windows +app_update 298740 +quit
 
